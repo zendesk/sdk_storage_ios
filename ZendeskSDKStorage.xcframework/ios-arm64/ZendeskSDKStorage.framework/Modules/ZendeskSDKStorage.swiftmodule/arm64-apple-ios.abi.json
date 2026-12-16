@@ -46,6 +46,761 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DefaultSDKFileStorage",
+        "printedName": "DefaultSDKFileStorage",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DefaultSDKFileStorage",
+                "printedName": "ZendeskSDKStorage.DefaultSDKFileStorage",
+                "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageVACycfc",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageVACycfc",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "isFullClearComplete",
+            "printedName": "isFullClearComplete",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV19isFullClearCompleteSbvp",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV19isFullClearCompleteSbvp",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV19isFullClearCompleteSbvg",
+                "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV19isFullClearCompleteSbvg",
+                "moduleName": "ZendeskSDKStorage",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "cleanupAllowsWrite",
+            "printedName": "cleanupAllowsWrite(forKey:in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV18cleanupAllowsWrite6forKey2inSbSS_SStF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV18cleanupAllowsWrite6forKey2inSbSS_SStF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "performScopedRemoval",
+            "printedName": "performScopedRemoval(in:forKey:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> Swift.Bool",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV20performScopedRemoval2in6forKey_ySS_SSSgS2bXEtF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV20performScopedRemoval2in6forKey_ySS_SSSgS2bXEtF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "retryScopedCleanup",
+            "printedName": "retryScopedCleanup(in:forKey:removeNamespace:removeKeys:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SDKStorageCleanupResult",
+                "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Swift.Bool",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Set<Swift.String>) -> Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV18retryScopedCleanup2in6forKey15removeNamespace0L4KeysAA0bH6ResultOSS_SSSgSbyXEShySSGALXEtF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV18retryScopedCleanup2in6forKey15removeNamespace0L4KeysAA0bH6ResultOSS_SSSgSbyXEShySSGALXEtF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeAll",
+            "printedName": "removeAll(secureStorage:beforeClear:afterClear:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorage",
+                "printedName": "ZendeskSDKStorage.SecureStorage",
+                "usr": "s:17ZendeskSDKStorage13SecureStorageC"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV9removeAll06secureE011beforeClear05afterJ0yAA06SecureE0C_yycyyctF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV9removeAll06secureE011beforeClear05afterJ0yAA06SecureE0C_yycyyctF",
+            "moduleName": "ZendeskSDKStorage",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeAllInBackground",
+            "printedName": "removeAllInBackground(secureStorage:beforeClear:afterClear:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorage",
+                "printedName": "ZendeskSDKStorage.SecureStorage",
+                "usr": "s:17ZendeskSDKStorage13SecureStorageC"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV21removeAllInBackground06secureE011beforeClear05afterL010completionyAA06SecureE0C_yycyycySbctF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV21removeAllInBackground06secureE011beforeClear05afterL010completionyAA06SecureE0C_yycyycySbctF",
+            "moduleName": "ZendeskSDKStorage",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "retryFullClearIfPending",
+            "printedName": "retryFullClearIfPending(removeKeychain:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ZendeskSDKStorage.SecureStorageRemoveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageRemoveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                    "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV23retryFullClearIfPending14removeKeychainSbAA06SecureE12RemoveResultOyXE_tF",
+            "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV23retryFullClearIfPending14removeKeychainSbAA06SecureE12RemoveResultOyXE_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:17ZendeskSDKStorage21DefaultSDKFileStorageV",
+        "mangledName": "$s17ZendeskSDKStorage21DefaultSDKFileStorageV",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SDKStorageCleanupResult",
+        "printedName": "SDKStorageCleanupResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "ready",
+            "printedName": "ready",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SDKStorageCleanupResult.Type) -> (Swift.Set<Swift.String>) -> ZendeskSDKStorage.SDKStorageCleanupResult",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Set<Swift.String>) -> ZendeskSDKStorage.SDKStorageCleanupResult",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SDKStorageCleanupResult",
+                        "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                        "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(pendingKeys: Swift.Set<Swift.String>)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Set",
+                            "printedName": "Swift.Set<Swift.String>",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ],
+                            "usr": "s:Sh"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SDKStorageCleanupResult",
+                        "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                        "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage0B13CleanupResultO5readyyACShySSG_tcACmF",
+            "mangledName": "$s17ZendeskSDKStorage0B13CleanupResultO5readyyACShySSG_tcACmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "blocked",
+            "printedName": "blocked",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SDKStorageCleanupResult.Type) -> ZendeskSDKStorage.SDKStorageCleanupResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SDKStorageCleanupResult",
+                    "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                    "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SDKStorageCleanupResult",
+                        "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                        "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage0B13CleanupResultO7blockedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage0B13CleanupResultO7blockedyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fullClearPending",
+            "printedName": "fullClearPending",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SDKStorageCleanupResult.Type) -> ZendeskSDKStorage.SDKStorageCleanupResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SDKStorageCleanupResult",
+                    "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                    "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SDKStorageCleanupResult",
+                        "printedName": "ZendeskSDKStorage.SDKStorageCleanupResult",
+                        "usr": "s:17ZendeskSDKStorage0B13CleanupResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage0B13CleanupResultO16fullClearPendingyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage0B13CleanupResultO16fullClearPendingyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage0B13CleanupResultO",
+        "mangledName": "$s17ZendeskSDKStorage0B13CleanupResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "ZendeskSDKLogger",
         "printedName": "ZendeskSDKLogger",
         "declKind": "Import",
@@ -109,6 +864,36 @@
               "RawDocComment"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "legacyFiles",
+            "printedName": "legacyFiles(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ListableFileStorage",
+                "printedName": "any ZendeskSDKStorage.ListableFileStorage",
+                "usr": "s:17ZendeskSDKStorage19ListableFileStorageP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage14StorageBuilderV11legacyFiles2inAA012ListableFileC0_pSS_tKFZ",
+            "mangledName": "$s17ZendeskSDKStorage14StorageBuilderV11legacyFiles2inAA012ListableFileC0_pSS_tKFZ",
+            "moduleName": "ZendeskSDKStorage",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -586,6 +1371,20 @@
             ],
             "usr": "s:SY",
             "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1154,6 +1953,2877 @@
             "mangledName": "$ss8CopyableP"
           }
         ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FileStorageReadResult",
+        "printedName": "FileStorageReadResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "value",
+            "printedName": "value",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type) -> (τ_0_0) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(τ_0_0) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO5valueyACyxGxcAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO5valueyACyxGxcAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "notFound",
+            "printedName": "notFound",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO8notFoundyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO8notFoundyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "unreadable",
+            "printedName": "unreadable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO10unreadableyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO10unreadableyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "corrupt",
+            "printedName": "corrupt",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO7corruptyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO7corruptyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "blocked",
+            "printedName": "blocked",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO7blockedyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO7blockedyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO",
+        "mangledName": "$s17ZendeskSDKStorage21FileStorageReadResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<Value>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CheckedFileStorage",
+        "printedName": "CheckedFileStorage",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "read",
+            "printedName": "read(forKey:ofType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageReadResult",
+                "printedName": "ZendeskSDKStorage.FileStorageReadResult<τ_1_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ],
+                "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_1_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage18CheckedFileStorageP4read6forKey6ofTypeAA0dE10ReadResultOyqd__GSS_qd__mtSeRd__SERd__lF",
+            "mangledName": "$s17ZendeskSDKStorage18CheckedFileStorageP4read6forKey6ofTypeAA0dE10ReadResultOyqd__GSS_qd__mtSeRd__SERd__lF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : ZendeskSDKStorage.CheckedFileStorage, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
+            "sugared_genericSig": "<Self, D where Self : ZendeskSDKStorage.CheckedFileStorage, D : Swift.Decodable, D : Swift.Encodable>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "write",
+            "printedName": "write(_:forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage18CheckedFileStorageP5write_6forKeySbqd___SStSeRd__SERd__lF",
+            "mangledName": "$s17ZendeskSDKStorage18CheckedFileStorageP5write_6forKeySbqd___SStSeRd__SERd__lF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : ZendeskSDKStorage.CheckedFileStorage, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
+            "sugared_genericSig": "<Self, E where Self : ZendeskSDKStorage.CheckedFileStorage, E : Swift.Decodable, E : Swift.Encodable>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:17ZendeskSDKStorage18CheckedFileStorageP",
+        "mangledName": "$s17ZendeskSDKStorage18CheckedFileStorageP",
+        "moduleName": "ZendeskSDKStorage",
+        "genericSig": "<τ_0_0 : ZendeskSDKStorage.Storage>",
+        "sugared_genericSig": "<Self : ZendeskSDKStorage.Storage>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Storage",
+            "printedName": "Storage",
+            "usr": "s:17ZendeskSDKStorage7StorageP",
+            "mangledName": "$s17ZendeskSDKStorage7StorageP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FileStorageItem",
+        "printedName": "FileStorageItem",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "key",
+            "printedName": "key",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage15FileStorageItemV3keySSvp",
+            "mangledName": "$s17ZendeskSDKStorage15FileStorageItemV3keySSvp",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage15FileStorageItemV3keySSvg",
+                "mangledName": "$s17ZendeskSDKStorage15FileStorageItemV3keySSvg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "modificationDate",
+            "printedName": "modificationDate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage15FileStorageItemV16modificationDate10Foundation0G0Vvp",
+            "mangledName": "$s17ZendeskSDKStorage15FileStorageItemV16modificationDate10Foundation0G0Vvp",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage15FileStorageItemV16modificationDate10Foundation0G0Vvg",
+                "mangledName": "$s17ZendeskSDKStorage15FileStorageItemV16modificationDate10Foundation0G0Vvg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:17ZendeskSDKStorage15FileStorageItemV",
+        "mangledName": "$s17ZendeskSDKStorage15FileStorageItemV",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FileStorageRemovalResult",
+        "printedName": "FileStorageRemovalResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "removed",
+            "printedName": "removed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.FileStorageRemovalResult.Type) -> ZendeskSDKStorage.FileStorageRemovalResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageRemovalResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                    "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageRemovalResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageRemovalResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                        "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO7removedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO7removedyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unconfirmed",
+            "printedName": "unconfirmed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.FileStorageRemovalResult.Type) -> ZendeskSDKStorage.FileStorageRemovalResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FileStorageRemovalResult",
+                    "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                    "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.FileStorageRemovalResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageRemovalResult",
+                        "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                        "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO11unconfirmedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO11unconfirmedyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO9hashValueSivp",
+            "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO9hashValueSivp",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO9hashValueSivg",
+                "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO9hashValueSivg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO4hash4intoys6HasherVz_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageRemovalResult",
+                "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageRemovalResult",
+                "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO2eeoiySbAC_ACtFZ",
+            "moduleName": "ZendeskSDKStorage",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO",
+        "mangledName": "$s17ZendeskSDKStorage24FileStorageRemovalResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ListableFileStorage",
+        "printedName": "ListableFileStorage",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "items",
+            "printedName": "items()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageReadResult",
+                "printedName": "ZendeskSDKStorage.FileStorageReadResult<[ZendeskSDKStorage.FileStorageItem]>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[ZendeskSDKStorage.FileStorageItem]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageItem",
+                        "printedName": "ZendeskSDKStorage.FileStorageItem",
+                        "usr": "s:17ZendeskSDKStorage15FileStorageItemV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage19ListableFileStorageP5itemsAA0dE10ReadResultOySayAA0dE4ItemVGGyF",
+            "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP5itemsAA0dE10ReadResultOySayAA0dE4ItemVGGyF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : ZendeskSDKStorage.ListableFileStorage>",
+            "sugared_genericSig": "<Self where Self : ZendeskSDKStorage.ListableFileStorage>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "readWithMetadata",
+            "printedName": "readWithMetadata(forKey:ofType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageReadResult",
+                "printedName": "ZendeskSDKStorage.FileStorageReadResult<(value: τ_1_0, item: ZendeskSDKStorage.FileStorageItem)>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(value: τ_1_0, item: ZendeskSDKStorage.FileStorageItem)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_1_0"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FileStorageItem",
+                        "printedName": "ZendeskSDKStorage.FileStorageItem",
+                        "usr": "s:17ZendeskSDKStorage15FileStorageItemV"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:17ZendeskSDKStorage21FileStorageReadResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_1_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage19ListableFileStorageP16readWithMetadata6forKey6ofTypeAA0dE10ReadResultOyqd__5value_AA0dE4ItemV4itemtGSS_qd__mtSeRd__SERd__lF",
+            "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP16readWithMetadata6forKey6ofTypeAA0dE10ReadResultOyqd__5value_AA0dE4ItemV4itemtGSS_qd__mtSeRd__SERd__lF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : ZendeskSDKStorage.ListableFileStorage, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
+            "sugared_genericSig": "<Self, D where Self : ZendeskSDKStorage.ListableFileStorage, D : Swift.Decodable, D : Swift.Encodable>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "remove",
+            "printedName": "remove(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage19ListableFileStorageP6remove6forKeyySS_tF",
+            "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP6remove6forKeyySS_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : ZendeskSDKStorage.ListableFileStorage>",
+            "sugared_genericSig": "<Self where Self : ZendeskSDKStorage.ListableFileStorage>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "clear",
+            "printedName": "clear()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage19ListableFileStorageP5clearyyF",
+            "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP5clearyyF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : ZendeskSDKStorage.ListableFileStorage>",
+            "sugared_genericSig": "<Self where Self : ZendeskSDKStorage.ListableFileStorage>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeExact",
+            "printedName": "removeExact(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FileStorageRemovalResult",
+                "printedName": "ZendeskSDKStorage.FileStorageRemovalResult",
+                "usr": "s:17ZendeskSDKStorage24FileStorageRemovalResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage19ListableFileStorageP11removeExact6forKeyAA0dE13RemovalResultOSSSg_tF",
+            "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP11removeExact6forKeyAA0dE13RemovalResultOSSSg_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : ZendeskSDKStorage.ListableFileStorage>",
+            "sugared_genericSig": "<Self where Self : ZendeskSDKStorage.ListableFileStorage>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:17ZendeskSDKStorage19ListableFileStorageP",
+        "mangledName": "$s17ZendeskSDKStorage19ListableFileStorageP",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorageSaveResult",
+        "printedName": "SecureStorageSaveResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "saved",
+            "printedName": "saved",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageSaveResult.Type) -> ZendeskSDKStorage.SecureStorageSaveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageSaveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageSaveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO5savedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO5savedyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageSaveResult.Type) -> ZendeskSDKStorage.SecureStorageSaveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageSaveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageSaveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO11unavailableyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO11unavailableyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "failed",
+            "printedName": "failed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageSaveResult.Type) -> ZendeskSDKStorage.SecureStorageSaveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageSaveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageSaveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageSaveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO6failedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO6failedyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageSaveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageSaveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO2eeoiySbAC_ACtFZ",
+            "moduleName": "ZendeskSDKStorage",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO9hashValueSivp",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO9hashValueSivp",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO9hashValueSivg",
+                "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO9hashValueSivg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO4hash4intoys6HasherVz_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO",
+        "mangledName": "$s17ZendeskSDKStorage23SecureStorageSaveResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorageReadResult",
+        "printedName": "SecureStorageReadResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "value",
+            "printedName": "value",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type) -> (τ_0_0) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(τ_0_0) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO5valueyACyxGxcAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO5valueyACyxGxcAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "notFound",
+            "printedName": "notFound",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO8notFoundyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO8notFoundyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO11unavailableyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO11unavailableyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "failed",
+            "printedName": "failed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO6failedyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO6failedyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "corrupt",
+            "printedName": "corrupt",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "GenericFunction",
+                "printedName": "<τ_0_0> (ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type) -> ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageReadResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageReadResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO7corruptyACyxGAEmlF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO7corruptyACyxGAEmlF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO",
+        "mangledName": "$s17ZendeskSDKStorage23SecureStorageReadResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<V>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorageRemoveResult",
+        "printedName": "SecureStorageRemoveResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "removed",
+            "printedName": "removed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageRemoveResult.Type) -> ZendeskSDKStorage.SecureStorageRemoveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageRemoveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                    "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageRemoveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                        "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO7removedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO7removedyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageRemoveResult.Type) -> ZendeskSDKStorage.SecureStorageRemoveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageRemoveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                    "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageRemoveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                        "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO11unavailableyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO11unavailableyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "failed",
+            "printedName": "failed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageRemoveResult.Type) -> ZendeskSDKStorage.SecureStorageRemoveResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageRemoveResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                    "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageRemoveResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                        "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO6failedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO6failedyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageRemoveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageRemoveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO2eeoiySbAC_ACtFZ",
+            "moduleName": "ZendeskSDKStorage",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO9hashValueSivp",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO9hashValueSivp",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO9hashValueSivg",
+                "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO9hashValueSivg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO4hash4intoys6HasherVz_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO",
+        "mangledName": "$s17ZendeskSDKStorage25SecureStorageRemoveResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorageItem",
+        "printedName": "SecureStorageItem",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "key",
+            "printedName": "key",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage17SecureStorageItemV3keySSvp",
+            "mangledName": "$s17ZendeskSDKStorage17SecureStorageItemV3keySSvp",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage17SecureStorageItemV3keySSvg",
+                "mangledName": "$s17ZendeskSDKStorage17SecureStorageItemV3keySSvg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "creationDate",
+            "printedName": "creationDate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage17SecureStorageItemV12creationDate10Foundation0G0Vvp",
+            "mangledName": "$s17ZendeskSDKStorage17SecureStorageItemV12creationDate10Foundation0G0Vvp",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage17SecureStorageItemV12creationDate10Foundation0G0Vvg",
+                "mangledName": "$s17ZendeskSDKStorage17SecureStorageItemV12creationDate10Foundation0G0Vvg",
+                "moduleName": "ZendeskSDKStorage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:17ZendeskSDKStorage17SecureStorageItemV",
+        "mangledName": "$s17ZendeskSDKStorage17SecureStorageItemV",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorageListResult",
+        "printedName": "SecureStorageListResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "items",
+            "printedName": "items",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageListResult.Type) -> ([ZendeskSDKStorage.SecureStorageItem]) -> ZendeskSDKStorage.SecureStorageListResult",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "([ZendeskSDKStorage.SecureStorageItem]) -> ZendeskSDKStorage.SecureStorageListResult",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageListResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[ZendeskSDKStorage.SecureStorageItem]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "SecureStorageItem",
+                            "printedName": "ZendeskSDKStorage.SecureStorageItem",
+                            "usr": "s:17ZendeskSDKStorage17SecureStorageItemV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageListResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageListResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO5itemsyACSayAA0cD4ItemVGcACmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageListResultO5itemsyACSayAA0cD4ItemVGcACmF",
+            "moduleName": "ZendeskSDKStorage"
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageListResult.Type) -> ZendeskSDKStorage.SecureStorageListResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageListResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageListResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageListResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO11unavailableyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageListResultO11unavailableyA2CmF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "failed",
+            "printedName": "failed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ZendeskSDKStorage.SecureStorageListResult.Type) -> ZendeskSDKStorage.SecureStorageListResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureStorageListResult",
+                    "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                    "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ZendeskSDKStorage.SecureStorageListResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureStorageListResult",
+                        "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                        "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO6failedyA2CmF",
+            "mangledName": "$s17ZendeskSDKStorage23SecureStorageListResultO6failedyA2CmF",
+            "moduleName": "ZendeskSDKStorage"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO",
+        "mangledName": "$s17ZendeskSDKStorage23SecureStorageListResultO",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SecureStorage",
+        "printedName": "SecureStorage",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorage",
+                "printedName": "ZendeskSDKStorage.SecureStorage",
+                "usr": "s:17ZendeskSDKStorage13SecureStorageC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageCACycfc",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageCACycfc",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Function",
+            "name": "isProtectedDataUnavailable",
+            "printedName": "isProtectedDataUnavailable()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC26isProtectedDataUnavailableSbyF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC26isProtectedDataUnavailableSbyF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "save",
+            "printedName": "save(_:forKey:namespace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageSaveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC4save_6forKey9namespaceAA0cD10SaveResultOx_SSSgSStSeRzSERzlF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC4save_6forKey9namespaceAA0cD10SaveResultOx_SSSgSStSeRzSERzlF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable, τ_0_0 : Swift.Encodable>",
+            "sugared_genericSig": "<V where V : Swift.Decodable, V : Swift.Encodable>",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "save",
+            "printedName": "save(_:forKey:namespace:originalCreationDate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageSaveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageSaveResult",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageSaveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Date?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC4save_6forKey9namespace20originalCreationDateAA0cD10SaveResultOx_SSSgSS10Foundation0K0VSgtSeRzSERzlF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC4save_6forKey9namespace20originalCreationDateAA0cD10SaveResultOx_SSSgSS10Foundation0K0VSgtSeRzSERzlF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable, τ_0_0 : Swift.Encodable>",
+            "sugared_genericSig": "<V where V : Swift.Decodable, V : Swift.Encodable>",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "read",
+            "printedName": "read(forKey:namespace:ofType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageReadResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageReadResult<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:17ZendeskSDKStorage23SecureStorageReadResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_0_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC4read6forKey9namespace6ofTypeAA0cD10ReadResultOyxGSSSg_SSxmtSeRzSERzlF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC4read6forKey9namespace6ofTypeAA0cD10ReadResultOyxGSSSg_SSxmtSeRzSERzlF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable, τ_0_0 : Swift.Encodable>",
+            "sugared_genericSig": "<V where V : Swift.Decodable, V : Swift.Encodable>",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "list",
+            "printedName": "list(namespace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageListResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageListResult",
+                "usr": "s:17ZendeskSDKStorage23SecureStorageListResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC4list9namespaceAA0cD10ListResultOSS_tF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC4list9namespaceAA0cD10ListResultOSS_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "remove",
+            "printedName": "remove(forKey:namespace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageRemoveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC6remove6forKey9namespaceAA0cD12RemoveResultOSS_SStF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC6remove6forKey9namespaceAA0cD12RemoveResultOSS_SStF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "remove",
+            "printedName": "remove(namespace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageRemoveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC6remove9namespaceAA0cD12RemoveResultOSS_tF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC6remove9namespaceAA0cD12RemoveResultOSS_tF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeAll",
+            "printedName": "removeAll()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SecureStorageRemoveResult",
+                "printedName": "ZendeskSDKStorage.SecureStorageRemoveResult",
+                "usr": "s:17ZendeskSDKStorage25SecureStorageRemoveResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage13SecureStorageC9removeAllAA0cD12RemoveResultOyF",
+            "mangledName": "$s17ZendeskSDKStorage13SecureStorageC9removeAllAA0cD12RemoveResultOyF",
+            "moduleName": "ZendeskSDKStorage",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17ZendeskSDKStorage13SecureStorageC",
+        "mangledName": "$s17ZendeskSDKStorage13SecureStorageC",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZendeskSDKStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "StorageClearGeneration",
+        "printedName": "StorageClearGeneration",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "StorageClearGeneration",
+                "printedName": "ZendeskSDKStorage.StorageClearGeneration",
+                "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC6sharedACvpZ",
+            "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC6sharedACvpZ",
+            "moduleName": "ZendeskSDKStorage",
+            "static": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "StorageClearGeneration",
+                    "printedName": "ZendeskSDKStorage.StorageClearGeneration",
+                    "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC6sharedACvgZ",
+                "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC6sharedACvgZ",
+                "moduleName": "ZendeskSDKStorage",
+                "static": true,
+                "implicit": true,
+                "isInternal": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "current",
+            "printedName": "current",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC7currentSivp",
+            "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC7currentSivp",
+            "moduleName": "ZendeskSDKStorage",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC7currentSivg",
+                "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC7currentSivg",
+                "moduleName": "ZendeskSDKStorage",
+                "isInternal": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "generationForBackgroundWork",
+            "printedName": "generationForBackgroundWork",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC27generationForBackgroundWorkSiSgvp",
+            "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC27generationForBackgroundWorkSiSgvp",
+            "moduleName": "ZendeskSDKStorage",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC27generationForBackgroundWorkSiSgvg",
+                "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC27generationForBackgroundWorkSiSgvg",
+                "moduleName": "ZendeskSDKStorage",
+                "isInternal": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "performIfCurrent",
+            "printedName": "performIfCurrent(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> τ_0_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC16performIfCurrentyxSgSi_xyXEtlF",
+            "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC16performIfCurrentyxSgSi_xyXEtlF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Value>",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "performConcurrentIfCurrent",
+            "printedName": "performConcurrentIfCurrent(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() throws -> τ_0_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC26performConcurrentIfCurrentyxSgSi_xyKXEtKlF",
+            "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC26performConcurrentIfCurrentyxSgSi_xyKXEtKlF",
+            "moduleName": "ZendeskSDKStorage",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Value>",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Rethrows",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17ZendeskSDKStorage22StorageClearGenerationC",
+        "mangledName": "$s17ZendeskSDKStorage22StorageClearGenerationC",
+        "moduleName": "ZendeskSDKStorage",
+        "isInternal": true,
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
       }
     ],
     "json_format_version": 8
@@ -1162,9 +4832,149 @@
     {
       "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/ComplexStorage.swift",
       "kind": "StringLiteral",
-      "offset": 1030,
+      "offset": 1062,
       "length": 29,
       "value": "\"com.zendesk.storage.complex\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/ComplexStorage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1967,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/FileProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1247,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/FileProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2114,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/FileProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2255,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/FileProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3114,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/FileProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3324,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "Array",
+      "offset": 2464,
+      "length": 219,
+      "value": "[\"com.zendesk.conversationKit\", \"com.zendesk.nativeMessaging\", \"com.zendesk.Messaging.\", \"com.zendesk.Zendesk\", \"com.zendesk.ProactiveMessaging\", \"com.zendesk.GuideKit\", \"com.zendesk.AnalyticsKit\"]"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3669,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3825,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "StringLiteral",
+      "offset": 3950,
+      "length": 12,
+      "value": "\".replaced-\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6364,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22523,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileMigrator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 23813,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKMigrationMarker.swift",
+      "kind": "StringLiteral",
+      "offset": 1641,
+      "length": 30,
+      "value": "\"com.zendesk.storage-migrated\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 3422,
+      "length": 28,
+      "value": "\"com.zendesk.messaging.data\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 3496,
+      "length": 28,
+      "value": "\".complete-protection-probe\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "Array",
+      "offset": 6063,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 6773,
+      "length": 9,
+      "value": "\"message\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 6884,
+      "length": 4,
+      "value": "\"id\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SDKFileStorage.swift",
+      "kind": "Dictionary",
+      "offset": 13056,
+      "length": 3,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageLogger.swift",
@@ -1179,6 +4989,97 @@
       "offset": 724,
       "length": 9,
       "value": "\"STORAGE\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 1214,
+      "length": 27,
+      "value": "\"com.zendesk.storage.sweep\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageBuilder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2603,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SecureStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 3599,
+      "length": 27,
+      "value": "\"com.zendesk.SecureStorage\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SecureStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 3729,
+      "length": 3,
+      "value": "\"\/\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/SecureStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 3830,
+      "length": 39,
+      "value": "\"com.zendesk.SecureStorage.teamIDProbe\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "StringLiteral",
+      "offset": 908,
+      "length": 27,
+      "value": "\"com.zendesk.storage.clear\""
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1137,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1174,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1214,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "Array",
+      "offset": 1267,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1304,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1357,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/Storage\/Storage\/Source\/StorageClearGeneration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1402,
+      "length": 1,
+      "value": "5"
     }
   ]
 }

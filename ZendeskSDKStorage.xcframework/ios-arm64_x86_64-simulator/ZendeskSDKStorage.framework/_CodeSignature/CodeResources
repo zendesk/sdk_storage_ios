@@ -14,47 +14,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3qddk3N/rciNpDQT78vLj6eE7Xc=
+		mJc6z2BSWWqMtni8Pz9hdvWITp8=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		yl84sWdu+O8g/Vp8pnn0Q3Q1k64=
+		DcBb2vE1IZZ2uLRxsMnCqTJ90+o=
+		</data>
+		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
+		<data>
+		7vY1l1TiOO8hr7I/EdcF7ErQHu4=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Mv/y7n40kfLDhqDp6lKK5PsK9cw=
+		09ouGry++qfQZjLRzTRJuWNuVNs=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		F4dVOSbC9da408SOLl2j92BDniE=
+		92k5Fc77XbM35aImcOh8PUqyYQ8=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Mv/y7n40kfLDhqDp6lKK5PsK9cw=
+		09ouGry++qfQZjLRzTRJuWNuVNs=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		A4qAE8NIVpdKtM6Lpxe7sNDaqBE=
+		XB/LPtGY1f0H1fVT7Xi+UtunHdw=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		yl84sWdu+O8g/Vp8pnn0Q3Q1k64=
+		DcBb2vE1IZZ2uLRxsMnCqTJ90+o=
+		</data>
+		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
+		<data>
+		DBO6odoFgj6V8J0ePM6qNi6RxxY=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rN4wbmg0ETXQLypdNwL8pQw+eow=
+		tpOvl7cMEbcWxrM0WKdR1gQuHQM=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		KFaOxm8gTb/MhzNnGsl/jWX6/jY=
+		RnJTD8ONiPv9zcsGUnXDpIHhVNE=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rN4wbmg0ETXQLypdNwL8pQw+eow=
+		tpOvl7cMEbcWxrM0WKdR1gQuHQM=
 		</data>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HEn77eDSpPW7TK5xLFh7nyU2EhE=
+		1MnrVR8IvgSDAFOx5/Wtpx0LYgU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,70 +93,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kjj1phRv6yjruO0tjrOHXG+oBT5wGc9Sa4YSZlnvSbE=
+			+G5DYmExNDAMhwhWyIONH2MugafpprqyHFaJcGna3Wc=
+			</data>
+		</dict>
+		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			KKUKMBhn88p7kMEJhso6LvMNcBU49MJ61HZafiwU5bM=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GQNUHDJJwaYB0LBA6nUk2+qU8OryJ5LN0BMHyUsSUJk=
+			jD5f9IDlXUx0ucmCz7NMpo9fPL+/i0qjED7pfqDO20E=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S4lrb8YgAgZaT43eePCrLLpEmDQ2NImUvShNXGIxN+8=
+			/f/AG2bUkZgWfOqA+pgCNcGbo0LGirAy8T+KccLbthc=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GQNUHDJJwaYB0LBA6nUk2+qU8OryJ5LN0BMHyUsSUJk=
+			jD5f9IDlXUx0ucmCz7NMpo9fPL+/i0qjED7pfqDO20E=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CfwIaf4CeIpTEquHu6NpKHIWhWHhKrhyiZgJjQsH2bM=
+			Gkk2iuRdpmf3rzqKQQ6XZHz29ir3DWqQVRD8SM9jqM0=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kjj1phRv6yjruO0tjrOHXG+oBT5wGc9Sa4YSZlnvSbE=
+			+G5DYmExNDAMhwhWyIONH2MugafpprqyHFaJcGna3Wc=
+			</data>
+		</dict>
+		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6eTNy/hlxqMLdcxpVx5q5liydDAGdmKuqHsaJFIt4r0=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ysWCcrcDiRiRxY585H3u4CStXeezlBDTiUIHkkzPYF0=
+			d/OHY2mSMkkeWVyGS4YxNIFkx45iVI2DCqCBrBPQkK8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			31Z2na1Y2UARTOKRE6NDnFRFnZcaMUrCmWRj5T26Hbc=
+			Xvnvd38f32UUJ3FOXjrKOE94bwUpILaLXdv467+MqwM=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ysWCcrcDiRiRxY585H3u4CStXeezlBDTiUIHkkzPYF0=
+			d/OHY2mSMkkeWVyGS4YxNIFkx45iVI2DCqCBrBPQkK8=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKStorage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4sWVF+jIL/8GpF7ZMnskIclNPXPJ+rjXyWILoo4ySBI=
+			o5+2HJ4trzds9ZJCserF+8UVSZgfljbRpI7Jgic6Rlw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
